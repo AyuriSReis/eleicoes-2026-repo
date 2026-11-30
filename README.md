@@ -90,7 +90,7 @@ A partir do cruzamento dos microdados de todas as urnas do Ceará, a equipe leva
 
 ### 1. Clonar o Repositório
 ```bash
-git clone https://github.com/ayurireiscentraldedados/eleicoes-2026-repo.git
+git clone https://github.com/AyuriSReis/eleicoes-2026-repo.git
 cd eleicoes-2026-repo
 ```
 
