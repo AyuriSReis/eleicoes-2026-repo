@@ -1,10 +1,12 @@
-# 🗳️ Cobertura Eleitoral Ceará & Brasil — Central de Dados O POVO
-
-[![Live Demo](https://img.shields.io/badge/Demo%20Online-mapa--ceara--presidente-brightgreen?style=for-the-badge&logo=google-chrome)](https://mapa-ceara-presidente.web.app)
-[![Data Journalism](https://img.shields.io/badge/Jornalismo%20de%20Dados-O%20POVO-orange?style=for-the-badge)](https://opovo.com.br)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-blue?style=for-the-badge&logo=python)](https://python.org)
-[![Leaflet](https://img.shields.io/badge/Leaflet-1.9.4-199900?style=for-the-badge&logo=leaflet)](https://leafletjs.com)
-[![Open Data](https://img.shields.io/badge/Dados%20Abertos-TSE%20Oficial-red?style=for-the-badge)](https://dadosabertos.tse.jus.br/)
+<div align="center">
+  <img src="./assets/repo-banner.svg" width="100%" alt="Cobertura Eleitoral — 6.647 Locais de Votação" />
+  <br/><br/>
+  <a href="https://mapa-ceara-presidente.web.app"><img src="https://img.shields.io/badge/LIVE%20APP-MAPA--CEARA--PRESIDENTE.WEB.APP-10141B?style=for-the-badge&labelColor=DC2626" alt="Live Demo" /></a>&nbsp;
+  <a href="https://github.com/AyuriSReis"><img src="https://img.shields.io/badge/AUTOR-AYURI%20REIS-10141B?style=for-the-badge&labelColor=171C26" alt="Autor" /></a>&nbsp;
+  <a href="./frontend"><img src="https://img.shields.io/badge/RENDER-LEAFLET%20CANVAS%2060%20FPS-10141B?style=for-the-badge&labelColor=171C26" alt="Leaflet Canvas" /></a>&nbsp;
+  <a href="./data"><img src="https://img.shields.io/badge/DADOS-TSE%20OFICIAL%206.647%20SE%C3%87%C3%95ES-10141B?style=for-the-badge&labelColor=171C26" alt="Dados TSE" /></a>
+</div>
+<br/>
 
 Repositório oficial dos pipelines de engenharia de dados, modelos de agregação de pesquisas, análises espaciais urna a urna e aplicação web interativa desenvolvidos para a **Central de Dados do Grupo O POVO** na cobertura das Eleições Presidenciais e Estaduais de 2026.
 
